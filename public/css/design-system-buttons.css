@@ -1,0 +1,302 @@
+/**
+ * Design System Button Styles
+ * Synchronized color scheme for all action buttons across the application
+ * 
+ * Color Palette:
+ * - Primary (Edit): #2196f3 - Blue
+ * - Success: #66bb6a - Green
+ * - Danger (Delete): #dc3545 - Red  
+ * - Warning: #ffa726 - Orange
+ * - Info: #42a5f5 - Blue
+ * - Secondary: #90a4ae - Gray-Blue
+ */
+
+:root {
+    /* Button Colors - Design System Palette */
+    --btn-primary-color: #2196f3;
+    --btn-primary-dark: #1976d2;
+    --btn-primary-darker: #1565c0;
+    
+    --btn-success-color: #66bb6a;
+    --btn-success-dark: #558b5e;
+    --btn-success-darker: #47a860;
+    
+    --btn-danger-color: #dc3545;
+    --btn-danger-dark: #c82333;
+    --btn-danger-darker: #bd2130;
+    
+    --btn-warning-color: #ffa726;
+    --btn-warning-dark: #ff9100;
+    --btn-warning-darker: #fb8c00;
+    
+    --btn-info-color: #42a5f5;
+    --btn-info-dark: #2196f3;
+    --btn-info-darker: #1e88e5;
+    
+    --btn-secondary-color: #90a4ae;
+    --btn-secondary-dark: #78909c;
+    --btn-secondary-darker: #607d8b;
+    
+    /* Button Settings */
+    --btn-border-radius: 8px;
+    --btn-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --btn-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --btn-shadow-hover: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== BASE ACTION BUTTON STYLES ===== */
+
+.btn-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem;
+    border: none;
+    border-radius: var(--btn-border-radius);
+    cursor: pointer;
+    transition: var(--btn-transition);
+    font-weight: 500;
+    outline: none;
+    text-decoration: none;
+}
+
+.btn-action:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+.btn-action:focus {
+    outline: 2px solid rgba(0, 0, 0, 0.2);
+    outline-offset: 2px;
+}
+
+/* ===== EDIT BUTTON (PRIMARY) ===== */
+
+.btn-edit {
+    background-color: transparent;
+    color: var(--btn-primary-color);
+}
+
+.btn-edit:hover {
+    background-color: rgba(33, 150, 243, 0.1);
+    color: var(--btn-primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-edit:active {
+    transform: translateY(0);
+    color: var(--btn-primary-darker);
+    background-color: rgba(33, 150, 243, 0.15);
+}
+
+/* ===== DELETE BUTTON (DANGER) ===== */
+
+.btn-delete {
+    background-color: transparent;
+    color: var(--btn-danger-color);
+}
+
+.btn-delete:hover {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: var(--btn-danger-dark);
+    transform: translateY(-2px);
+}
+
+.btn-delete:active {
+    transform: translateY(0);
+    color: var(--btn-danger-darker);
+    background-color: rgba(220, 53, 69, 0.15);
+}
+
+/* ===== VIEW BUTTON (INFO) ===== */
+
+.btn-view {
+    background-color: transparent;
+    color: var(--btn-info-color);
+}
+
+.btn-view:hover {
+    background-color: rgba(66, 165, 245, 0.1);
+    color: var(--btn-info-dark);
+    transform: translateY(-2px);
+}
+
+.btn-view:active {
+    transform: translateY(0);
+    color: var(--btn-info-darker);
+    background-color: rgba(66, 165, 245, 0.15);
+}
+
+/* ===== SUCCESS BUTTON ===== */
+
+.btn-success {
+    background-color: transparent;
+    color: var(--btn-success-color);
+}
+
+.btn-success:hover {
+    background-color: rgba(102, 187, 106, 0.1);
+    color: var(--btn-success-dark);
+    transform: translateY(-2px);
+}
+
+.btn-success:active {
+    transform: translateY(0);
+    color: var(--btn-success-darker);
+    background-color: rgba(102, 187, 106, 0.15);
+}
+
+/* ===== WARNING BUTTON ===== */
+
+.btn-warning {
+    background-color: transparent;
+    color: var(--btn-warning-color);
+}
+
+.btn-warning:hover {
+    background-color: rgba(255, 167, 38, 0.1);
+    color: var(--btn-warning-dark);
+    transform: translateY(-2px);
+}
+
+.btn-warning:active {
+    transform: translateY(0);
+    color: var(--btn-warning-darker);
+    background-color: rgba(255, 167, 38, 0.15);
+}
+
+/* ===== SECONDARY ACTION BUTTON ===== */
+
+.btn-secondary-action {
+    background-color: transparent;
+    color: var(--btn-secondary-color);
+}
+
+.btn-secondary-action:hover {
+    background-color: rgba(144, 164, 174, 0.1);
+    color: var(--btn-secondary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-secondary-action:active {
+    transform: translateY(0);
+    color: var(--btn-secondary-darker);
+    background-color: rgba(144, 164, 174, 0.15);
+}
+
+/* ===== ICON BUTTON STYLES ===== */
+
+.btn-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    min-width: 36px;
+    min-height: 36px;
+}
+
+.btn-action .material-icons {
+    font-size: 20px;
+    line-height: 1;
+}
+
+/* ===== RIPPLE EFFECT ===== */
+
+.ripple-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    transform: translate(-50%, -50%);
+    animation: ripple 0.6s ease-out;
+}
+
+@keyframes ripple {
+    to {
+        width: 60px;
+        height: 60px;
+        opacity: 0;
+    }
+}
+
+/* ===== BUTTON GROUP SPACING ===== */
+
+.btn-group-action {
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.btn-group-action .btn-action {
+    margin: 0;
+}
+
+/* ===== RESPONSIVE STYLES ===== */
+
+@media (max-width: 576px) {
+    .btn-action {
+        padding: 0.375rem;
+    }
+    
+    .btn-icon {
+        width: 32px;
+        height: 32px;
+        min-width: 32px;
+        min-height: 32px;
+    }
+    
+    .btn-action .material-icons {
+        font-size: 18px;
+    }
+}
+
+/* ===== ACCESSIBILITY ===== */
+
+.btn-action:focus-visible {
+    outline: 3px solid var(--btn-primary-color);
+    outline-offset: 2px;
+}
+
+.btn-delete:focus-visible {
+    outline-color: var(--btn-danger-color);
+}
+
+.btn-view:focus-visible {
+    outline-color: var(--btn-info-color);
+}
+
+.btn-success:focus-visible {
+    outline-color: var(--btn-success-color);
+}
+
+/* ===== TOOLTIPS ===== */
+
+[data-bs-tooltip] {
+    position: relative;
+}
+
+/* ===== LIGHT/DARK MODE SUPPORT ===== */
+
+@media (prefers-color-scheme: dark) {
+    .btn-edit {
+        background-color: transparent;
+    }
+    
+    .btn-edit:hover {
+        background-color: rgba(33, 150, 243, 0.15);
+    }
+    
+    .btn-delete {
+        background-color: transparent;
+    }
+    
+    .btn-delete:hover {
+        background-color: rgba(220, 53, 69, 0.15);
+    }
+}

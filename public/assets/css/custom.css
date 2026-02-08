@@ -1,0 +1,255 @@
+/* Material Icons Styling - Already defined in Dashboard CSS but keeping consistency */
+.material-icons {
+    font-family: 'Material Icons Round' !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    font-size: 24px !important;
+    display: inline-block !important;
+    line-height: 1 !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    word-wrap: normal !important;
+    white-space: nowrap !important;
+    direction: ltr !important;
+    -webkit-font-smoothing: antialiased !important;
+    text-rendering: optimizeLegibility !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    font-feature-settings: "liga" !important;
+}
+
+/* Gradient Backgrounds */
+.bg-gradient-success {
+    background: linear-gradient(45deg, #11cdef 0%, #08a3a1 100%) !important;
+}
+
+.bg-gradient-warning {
+    background: linear-gradient(45deg, #fb6340 0%, #fbc658 100%) !important;
+}
+
+.bg-gradient-info {
+    background: linear-gradient(45deg, #51cbce 0%, #2196f3 100%) !important;
+}
+
+.bg-gradient-primary {
+    background: linear-gradient(45deg, #11cdef 0%, #51cbce 100%) !important;
+}
+
+.bg-gradient-danger {
+    background: linear-gradient(45deg, #f5365c 0%, #ec250d 100%) !important;
+}
+
+/* Card Styling */
+.card {
+    border-radius: 12px !important;
+    border: none !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08) !important;
+    transition: transform 0.2s, box-shadow 0.2s !important;
+}
+
+.card:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12) !important;
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+}
+
+/* Table Styling */
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa !important;
+}
+
+/* Progress Bar */
+.progress {
+    background-color: #f0f0f0 !important;
+}
+
+.progress-bar {
+    transition: width 0.3s ease !important;
+}
+
+/* Badge Styling */
+.badge {
+    padding: 6px 12px !important;
+    border-radius: 4px !important;
+    font-weight: 500 !important;
+    font-size: 0.75rem !important;
+}
+
+/* Text Utilities */
+.text-muted {
+    color: #999 !important;
+}
+
+.text-xs {
+    font-size: 0.75rem !important;
+}
+
+.text-sm {
+    font-size: 0.875rem !important;
+}
+
+.font-weight-bold {
+    font-weight: 600 !important;
+}
+
+.opacity-3 {
+    opacity: 0.3 !important;
+}
+
+.opacity-7 {
+    opacity: 0.7 !important;
+}
+
+.border-left {
+    border-left: 5px solid !important;
+}
+
+/* Student Report Styling */
+.nav-tabs {
+    border-bottom: 2px solid #e3e3e3 !important;
+}
+
+.nav-tabs .nav-link {
+    color: #6c757d !important;
+    border: none !important;
+    padding: 1rem 1.5rem !important;
+    font-weight: 500 !important;
+    transition: all 0.3s ease !important;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #51cbce !important;
+    border-bottom: 3px solid #51cbce !important;
+}
+
+.nav-tabs .nav-link.active {
+    color: #51cbce !important;
+    border-bottom: 3px solid #51cbce !important;
+    background-color: transparent !important;
+}
+
+/* Score Badge Colors */
+.bg-orange {
+    background-color: #ff9800 !important;
+    color: white !important;
+}
+
+.bg-info {
+    background-color: #2196f3 !important;
+}
+
+/* Chart Container */
+canvas {
+    max-height: 300px !important;
+}
+
+/* Table Styling */
+.table-responsive {
+    border-radius: 8px !important;
+}
+
+.table thead th {
+    background-color: #f7f9fc !important;
+    border-top: none !important;
+    font-weight: 600 !important;
+    color: #6c757d !important;
+}
+
+.table tbody tr:hover {
+    background-color: #f7f9fc !important;
+}
+
+.table tbody td {
+    vertical-align: middle !important;
+}
+
+/* Alert Styling */
+.alert {
+    border: none !important;
+    border-radius: 8px !important;
+}
+
+.alert-info {
+    background-color: #e8f4fd !important;
+    color: #0c5aa0 !important;
+    border-left: 4px solid #2196f3 !important;
+}
+
+.alert-warning {
+    background-color: #fff3cd !important;
+    color: #856404 !important;
+    border-left: 4px solid #ffc107 !important;
+}
+
+/* Progress Bar */
+.progress {
+    height: 10px !important;
+    border-radius: 10px !important;
+    background-color: #f0f0f0 !important;
+}
+
+.progress .progress-bar {
+    background: linear-gradient(90deg, #51cbce 0%, #2196f3 100%) !important;
+    border-radius: 10px !important;
+}
+
+/* Form Control Styling */
+.form-control {
+    border: 1px solid #ddd !important;
+    border-radius: 8px !important;
+    padding: 0.75rem 1rem !important;
+    transition: border-color 0.3s ease !important;
+}
+
+.form-control:focus {
+    border-color: #51cbce !important;
+    box-shadow: 0 0 0 0.2rem rgba(81, 203, 206, 0.25) !important;
+}
+
+.form-label {
+    font-weight: 500 !important;
+    color: #6c757d !important;
+    margin-bottom: 0.5rem !important;
+}
+
+/* Badge Styling */
+.badge {
+    padding: 0.5rem 0.75rem !important;
+    border-radius: 6px !important;
+    font-weight: 500 !important;
+}
+
+.badge.bg-success {
+    background-color: #4caf50 !important;
+}
+
+.badge.bg-danger {
+    background-color: #f44336 !important;
+}
+
+.badge.bg-warning {
+    background-color: #ffc107 !important;
+    color: #000 !important;
+}
+
+.badge.bg-info {
+    background-color: #2196f3 !important;
+}
+
+/* Tab Content Animation */
+.tab-pane {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+

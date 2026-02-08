@@ -1,0 +1,589 @@
+/* =====================================
+   Subject Management Forms - Improved CSS
+   ===================================== */
+
+/* ============= MODAL STYLING ============= */
+
+#monHocModal .modal-content,
+#deleteMonHocModal .modal-content {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    animation: slideIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#monHocModal .modal-header,
+#deleteMonHocModal .modal-header {
+    border-bottom: 2px solid #f0f2f5;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    padding: 1.5rem;
+    border-radius: 12px 12px 0 0;
+}
+
+#monHocModal .modal-title,
+#deleteMonHocModal .modal-title {
+    font-weight: 700;
+    color: #2c3e50;
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+}
+
+#monHocModal .modal-body {
+    padding: 2rem;
+    background-color: #ffffff;
+}
+
+#deleteMonHocModal .modal-body {
+    padding: 2rem;
+    background-color: #ffffff;
+    text-align: center;
+    color: #555;
+    font-size: 1rem;
+}
+
+#monHocModal .modal-footer,
+#deleteMonHocModal .modal-footer {
+    border-top: 1px solid #f0f2f5;
+    padding: 1.5rem;
+    background-color: #f8f9fa;
+    border-radius: 0 0 12px 12px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+/* ============= FORM LABELS ============= */
+
+#monHocForm .form-label {
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 0.95rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.3px;
+}
+
+#monHocForm .form-label::after {
+    content: '';
+    display: inline-block;
+    width: 4px;
+    height: 4px;
+    background-color: #e91e63;
+    border-radius: 50%;
+    margin-left: 0.4rem;
+}
+
+/* ============= FORM CONTROLS ============= */
+
+#monHocForm .form-control,
+#mySubjectForm .form-control {
+    border: 2px solid #e9ecef;
+    padding: 0.875rem 1rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #2c3e50;
+    background-color: #ffffff;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+#monHocForm .form-control:focus,
+#mySubjectForm .form-control:focus {
+    border-color: #e91e63;
+    box-shadow: 0 4px 12px rgba(233, 30, 99, 0.15);
+    background-color: #fff;
+    color: #2c3e50;
+    outline: none;
+}
+
+#monHocForm .form-control::placeholder,
+#mySubjectForm .form-control::placeholder {
+    color: #adb5bd;
+    font-weight: 400;
+}
+
+#monHocForm .form-control:hover:not(:focus),
+#mySubjectForm .form-control:hover:not(:focus) {
+    border-color: #dee2e6;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* ============= FORM GROUPS ============= */
+
+#monHocForm .mb-3 {
+    margin-bottom: 1.5rem;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#monHocForm .mb-3:first-child {
+    animation-delay: 0.1s;
+}
+
+#monHocForm .mb-3:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+#monHocForm .mb-3:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+/* ============= TEXTAREA STYLING ============= */
+
+#monHocForm textarea.form-control {
+    resize: vertical;
+    min-height: 100px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#monHocForm textarea.form-control:focus {
+    box-shadow: 0 6px 16px rgba(233, 30, 99, 0.2);
+}
+
+/* ============= BUTTON STYLES ============= */
+
+.modal-footer .btn {
+    padding: 0.6rem 1.5rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.modal-footer .btn-secondary {
+    background-color: #95a5a6;
+    color: white;
+}
+
+.modal-footer .btn-secondary:hover {
+    background-color: #7f8c8d;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(127, 140, 141, 0.3);
+}
+
+.modal-footer .btn-primary {
+    background: linear-gradient(135deg, #e91e63 0%, #c2185b 100%);
+    color: white;
+}
+
+.modal-footer .btn-primary:hover {
+    background: linear-gradient(135deg, #c2185b 0%, #a01148 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(233, 30, 99, 0.4);
+}
+
+.modal-footer .btn-primary:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(233, 30, 99, 0.3);
+}
+
+.modal-footer .btn-danger {
+    background-color: #dc3545;
+    color: white;
+}
+
+.modal-footer .btn-danger:hover {
+    background-color: #c82333;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(220, 53, 69, 0.3);
+}
+
+.modal-footer .btn-danger:active {
+    transform: translateY(0);
+    background-color: #bd2130;
+}
+
+/* ============= TABLE STYLING ============= */
+
+.table {
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+}
+
+.table thead tr {
+    background: linear-gradient(135deg, #f5f7fa 0%, #f0f2f5 100%);
+    border-bottom: 2px solid #e9ecef;
+}
+
+.table thead th {
+    font-weight: 700;
+    color: #2c3e50;
+    padding: 1.2rem !important;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    background: none;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid #f0f2f5;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.table tbody td {
+    padding: 1.2rem !important;
+    color: #555;
+    font-size: 0.875rem;
+    vertical-align: middle;
+}
+
+.table tbody td .text-xs {
+    font-weight: 500;
+}
+
+/* ============= BUTTON GROUP STYLING ============= */
+
+.btn-group-action {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-group-action .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.btn-group-action .btn-icon {
+    background-color: transparent;
+}
+
+.btn-group-action .btn-edit {
+    color: #2196f3;
+}
+
+.btn-group-action .btn-edit:hover {
+    background-color: rgba(33, 150, 243, 0.1);
+    color: #1976d2;
+    transform: scale(1.1);
+}
+
+.btn-group-action .btn-edit:active {
+    color: #1565c0;
+    background-color: rgba(33, 150, 243, 0.15);
+    transform: scale(0.98);
+}
+
+.btn-group-action .btn-delete {
+    color: #dc3545;
+}
+
+.btn-group-action .btn-delete:hover {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #c82333;
+    transform: scale(1.1);
+}
+
+.btn-group-action .btn-delete:active {
+    color: #bd2130;
+    background-color: rgba(220, 53, 69, 0.15);
+    transform: scale(0.98);
+}
+
+/* ============= ADD BUTTON STYLING ============= */
+
+.me-3.my-3.text-end {
+    animation: fadeInDown 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.btn.bg-gradient-dark {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%) !important;
+    padding: 0.625rem 1.5rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 12px rgba(44, 62, 80, 0.2);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn.bg-gradient-dark:hover {
+    background: linear-gradient(135deg, #1a252f 0%, #2c3e50 100%) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(44, 62, 80, 0.3);
+}
+
+.btn.bg-gradient-dark:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.2);
+}
+
+/* ============= CARD STYLING ============= */
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+    background: linear-gradient(135deg, #f8f9fa 0%, #f0f2f5 100%);
+    border: none;
+    border-bottom: 2px solid #f0f2f5;
+    padding: 1.5rem;
+}
+
+.card-header h6 {
+    color: #2c3e50;
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: 0.3px;
+    margin: 0;
+}
+
+.card-body {
+    padding: 2rem;
+    background-color: #ffffff;
+}
+
+/* ============= ALERT STYLING ============= */
+
+.alert {
+    border: none;
+    border-radius: 8px;
+    border-left: 4px solid;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+    animation: slideInAlert 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes slideInAlert {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border-left-color: #28a745;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-left-color: #dc3545;
+}
+
+.alert-dismissible .btn-close {
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.alert-dismissible .btn-close:hover {
+    opacity: 1;
+}
+
+/* ============= PAGINATION STYLING ============= */
+
+.pagination {
+    gap: 0.3rem;
+}
+
+.pagination .page-link {
+    border-radius: 6px;
+    border: 2px solid #e9ecef;
+    color: #2c3e50;
+    font-weight: 500;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 0.5rem 0.75rem;
+}
+
+.pagination .page-link:hover {
+    background-color: #f0f2f5;
+    border-color: #e91e63;
+    color: #e91e63;
+    transform: translateY(-2px);
+}
+
+.pagination .page-item.active .page-link {
+    background: linear-gradient(135deg, #e91e63 0%, #c2185b 100%);
+    border-color: #e91e63;
+    box-shadow: 0 4px 12px rgba(233, 30, 99, 0.3);
+}
+
+.pagination .page-item.disabled .page-link {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ============= EMPTY STATE STYLING ============= */
+
+.table tbody tr:only-of-type td {
+    text-align: center;
+    padding: 3rem 1rem !important;
+    color: #999;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* ============= RESPONSIVE DESIGN ============= */
+
+@media (max-width: 768px) {
+    .table {
+        font-size: 0.8rem;
+    }
+
+    .table thead th,
+    .table tbody td {
+        padding: 0.75rem !important;
+    }
+
+    .btn-group-action {
+        gap: 0.3rem;
+    }
+
+    .btn-group-action .btn {
+        width: 32px;
+        height: 32px;
+        font-size: 0.9rem;
+    }
+
+    .modal-title {
+        font-size: 1.1rem;
+    }
+
+    #monHocForm .mb-3 {
+        margin-bottom: 1.2rem;
+    }
+
+    .modal-footer {
+        flex-direction: column;
+    }
+
+    .modal-footer .btn {
+        width: 100%;
+    }
+
+    .btn.bg-gradient-dark {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+    #monHocModal .modal-dialog {
+        margin: 0.5rem;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+
+    .table thead th {
+        padding: 0.75rem !important;
+        font-size: 0.65rem;
+    }
+
+    .table tbody td {
+        padding: 0.75rem !important;
+        font-size: 0.75rem;
+    }
+
+    .btn-group-action {
+        gap: 0.2rem;
+    }
+
+    .btn-group-action .btn {
+        width: 30px;
+        height: 30px;
+        font-size: 0.8rem;
+    }
+}
+
+/* ============= ACCESSIBILITY ============= */
+
+.btn:focus,
+.form-control:focus,
+.page-link:focus {
+    outline: 2px solid #e91e63;
+    outline-offset: 2px;
+}
+
+/* ============= PRINT STYLES ============= */
+
+@media print {
+    .btn-group-action,
+    .me-3.my-3.text-end,
+    .pagination {
+        display: none;
+    }
+
+    .table {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}
